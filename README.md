@@ -2,7 +2,7 @@
 
 Find which external drive a file is on, even when the drive is unplugged.
 
-[Try the demo — no account needed](https://diskpeek.com/demo) · [Join the open beta](https://diskpeek.com/)
+[Try the demo (no account needed)](https://diskpeek.com/demo) · [Join the open beta](https://diskpeek.com/)
 
 ## Why I built it
 
