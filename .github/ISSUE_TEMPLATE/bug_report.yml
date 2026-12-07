@@ -1,0 +1,65 @@
+name: Bug report
+description: Something in DiskPeek doesn't work the way it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. **This issue will be public**, so leave out private file names, folder paths, email addresses and screenshots that show your files. If the report needs them, email privacy@diskpeek.com instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+      placeholder: "1. Plugged in a drive\n2. The tray said ...\n3. Expected ..., but ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Desktop app (tray)
+        - Web app
+        - Phone browser
+        - Website (diskpeek.com pages)
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Linux
+        - Phone or tablet
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: DiskPeek version
+      description: Shown in the tray menu or on the Downloads page.
+      placeholder: e.g. 0.3.2
+  - type: dropdown
+    id: filesystem
+    attributes:
+      label: Drive filesystem (if it's about a drive)
+      options:
+        - NTFS
+        - exFAT
+        - FAT32
+        - APFS
+        - HFS+
+        - ext4
+        - Other / not sure
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log excerpt (optional)
+      description: From the tray menu, Open logs. Check it for private file names before pasting.
+      render: shell

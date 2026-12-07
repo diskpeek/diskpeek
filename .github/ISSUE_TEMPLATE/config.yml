@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private report (file names, paths, account or security)
+    url: https://diskpeek.com/privacy
+    about: Email privacy@diskpeek.com instead of opening a public issue.
+  - name: Try the demo
+    url: https://diskpeek.com/demo
+    about: Sample drives, no account needed.

@@ -1,0 +1,27 @@
+name: Feature request
+description: Something DiskPeek doesn't do yet, or could do better.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the situation, not only the feature. How do you handle it today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: Your idea of how DiskPeek could handle it. Rough is fine.
+  - type: dropdown
+    id: who
+    attributes:
+      label: How do you use your drives?
+      options:
+        - Photography
+        - Video editing
+        - Music or audio
+        - Archiving / data hoarding
+        - Studio or team
+        - Other
